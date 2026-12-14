@@ -1,4 +1,4 @@
-from qiskit_qc_lab.bell_state import BellState
+from quantum_lab.circuits.bell_state import BellState
 
 def main():
   bs = BellState()
@@ -13,12 +13,12 @@ def main():
   print(b_10_c)
   print(b_10_res)
 
-  b_01_c = bs.b01()
+  b_01_c = bs.b01(measure=True)
   b_01_res = bs.sampler(b_01_c, 100)
   print(b_01_c)
   print(b_01_res)
 
-  b_11_c = bs.b11()
+  b_11_c = bs.b11(measure=True)
   b_11_res = bs.sampler(b_11_c, 100)
   print(b_11_c)
   print(b_11_res)
