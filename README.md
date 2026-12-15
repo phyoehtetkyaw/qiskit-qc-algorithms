@@ -4,4 +4,7 @@ A practice project for quantum circuit design and quantum algorithms using IBM Q
 
 ## Preface
 
-This is an ongoing project for building and experimenting with quantum circuits and algorithms. The current implementations include Bell state preparation and Bell measurement, forming the foundation for exploring quantum entanglement, measurement, and more advanced quantum algorithms.
+This is an ongoing project for building and experimenting with quantum circuits and algorithms. The current implementations include:
+
+- [Bell State](./src/quantum_lab/circuits/bell_state.py) - Preparation of Bell states using Hadamard and CNOT gates.
+- [Bell Measurement](./src/quantum_lab/circuits/bell_state.py#L43-L48) - Measurement and decoding of entangled states with CNOT and Hadamard gates.
